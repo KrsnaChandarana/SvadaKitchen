@@ -1,0 +1,738 @@
+{
+  "recipes": {
+  "Svādish Sps": {
+        "pav_bhaji": {
+          "name": "Pav Bhaji",
+        "category": "Svādish Sps",
+          "time": "40 mins",
+        "difficulty": "Medium",
+        "description": "A Mumbai street food favorite made with spicy mashed vegetables served with buttered pav buns.",
+          "ingredients": [
+            "4 boiled potatoes",
+            "1 cup cauliflower florets",
+            "1/2 cup green peas",
+            "1 cup chopped onions",
+            "1 cup chopped tomatoes",
+            "1/2 cup chopped capsicum",
+            "2 tbsp pav bhaji masala",
+            "1 tsp red chilli powder",
+            "Salt to taste",
+            "Butter for cooking",
+            "Pav buns"
+          ],
+          "instructions": [
+            "Boil potatoes, cauliflower and peas in a pressure cooker until soft. Mash well and set aside.",
+            "Heat butter in a large pan. Add chopped onions and sauté until golden brown.",
+            "Add tomatoes and capsicum, cook on medium flame until soft and mushy.",
+            "Mix in pav bhaji masala, red chilli powder and salt. Sauté for a minute.",
+            "Add the mashed vegetables and 1 cup water. Mix and mash with a potato masher for 8–10 minutes until thick and well blended.",
+            "Simmer the bhaji for another 5 minutes on low flame, stirring occasionally.",
+            "Toast the pav buns with butter on a tawa until golden.",
+            "Serve the bhaji hot with buttered pav, chopped onions and lemon wedges."
+          ],
+        "image": "https://www.cookwithmanali.com/wp-content/uploads/2018/05/Best-Pav-Bhaji-Recipe.jpg"
+        },
+        "ragda_pattice": {
+          "name": "Ragda Pattice",
+        "category": "Svādish Sps",
+          "time": "45 mins",
+        "difficulty": "Medium",
+        "description": "A spicy and tangy Mumbai chaat dish made with potato patties topped with white pea curry and chutneys.",
+          "ingredients": [
+            "1 cup dried white peas (soaked overnight)",
+            "4 boiled potatoes",
+            "1 tsp ginger-garlic paste",
+            "1 tsp cumin powder",
+            "1 tsp chaat masala",
+            "Salt to taste",
+            "Oil for shallow frying",
+            "Green chutney and tamarind chutney",
+            "Finely chopped onions and sev for garnish"
+          ],
+          "instructions": [
+            "Pressure cook soaked white peas with salt until soft. Slightly mash to form a thick ragda.",
+            "Boil and mash potatoes. Add salt and shape into round patties.",
+            "Shallow fry the patties on a tawa with a little oil until both sides are golden brown.",
+            "For serving, place 2 patties on a plate and pour hot ragda on top.",
+            "Drizzle green chutney and tamarind chutney over it.",
+            "Top with chopped onions, sev and sprinkle chaat masala.",
+            "Serve hot immediately."
+          ],
+        "image": "https://images.unsplash.com/photo-1632167768634-bc7e7cfcfe5b"
+        },
+        "chole_bhature": {
+          "name": "Chole Bhature",
+        "category": "Svādish Sps",
+          "time": "1 hr",
+        "difficulty": "Hard",
+        "description": "A classic North Indian combination of spicy chickpea curry served with deep-fried fluffy bhature.",
+          "ingredients": [
+            "1 cup chickpeas (soaked overnight)",
+            "2 onions, finely chopped",
+            "2 tomatoes, pureed",
+            "1 tbsp ginger-garlic paste",
+            "2 tsp chole masala",
+            "1 tsp cumin seeds",
+            "1 tsp red chilli powder",
+            "Salt to taste",
+            "Oil",
+            "For Bhature: 2 cups maida, 2 tbsp curd, 1/2 tsp baking powder, salt, water for kneading"
+          ],
+          "instructions": [
+            "Pressure cook soaked chickpeas with salt until soft.",
+            "Heat oil in a pan. Add cumin seeds and let them splutter.",
+            "Add chopped onions and sauté until golden brown. Add ginger-garlic paste and cook for a minute.",
+            "Stir in tomato puree, chole masala, red chilli powder and cook until oil separates.",
+            "Add boiled chickpeas with some water. Simmer for 15 minutes until thick and flavorful.",
+            "For bhature, knead a soft dough with maida, curd, baking powder, salt and water. Rest for 2 hours.",
+            "Roll out bhature and deep fry in hot oil until puffed and golden.",
+            "Serve hot chole with bhature, sliced onions and lemon wedges."
+          ],
+        "image": "https://images.unsplash.com/photo-1626074353751-34b93cf9f5f1"
+        }
+  },
+  "Bhaji": {
+        "dal_makhni": {
+          "name": "Dal Makhni",
+        "category": "Bhaji",
+          "time": "1 hr",
+        "difficulty": "Medium",
+        "description": "A rich and creamy lentil dish slow-cooked with butter, cream, and aromatic spices.",
+          "ingredients": [
+            "1 cup whole black urad dal (soaked overnight)",
+            "1/4 cup rajma (soaked overnight)",
+            "1 onion, finely chopped",
+            "2 tomatoes, pureed",
+            "1 tbsp ginger-garlic paste",
+            "1 tsp cumin seeds",
+            "1 tsp red chilli powder",
+            "1 tsp garam masala",
+            "1/2 cup fresh cream",
+            "Butter",
+            "Salt to taste"
+          ],
+          "instructions": [
+            "Pressure cook soaked urad dal and rajma with salt until soft (5–6 whistles).",
+            "Mash lightly and set aside.",
+            "Heat butter in a pan. Add cumin seeds and let them splutter.",
+            "Add onions and sauté until golden. Stir in ginger-garlic paste and cook for 1 minute.",
+            "Add tomato puree, red chilli powder and cook until oil separates.",
+            "Add the cooked dal and rajma. Simmer on low heat for 20–25 minutes, stirring occasionally.",
+            "Mix in cream and garam masala. Simmer for 5 more minutes for a rich consistency.",
+            "Serve hot with naan or rice."
+          ],
+        "image": "https://images.unsplash.com/photo-1633419461186-196bb69b44f8"
+        },
+        "rajma": {
+          "name": "Rajma",
+        "category": "Bhaji",
+          "time": "50 mins",
+        "difficulty": "Medium",
+        "description": "A comforting Punjabi curry made from red kidney beans simmered in spiced tomato gravy.",
+          "ingredients": [
+            "1 cup rajma (soaked overnight)",
+            "1 onion, finely chopped",
+            "2 tomatoes, pureed",
+            "1 tbsp ginger-garlic paste",
+            "1 tsp cumin seeds",
+            "1 tsp coriander powder",
+            "1 tsp red chilli powder",
+            "1/2 tsp turmeric powder",
+            "1 tsp garam masala",
+            "Salt to taste",
+            "Oil"
+          ],
+          "instructions": [
+            "Pressure cook soaked rajma with salt until soft (5–6 whistles).",
+            "Heat oil in a pan. Add cumin seeds and let them splutter.",
+            "Add onions and sauté until golden. Stir in ginger-garlic paste and cook for 1 minute.",
+            "Add tomato puree and all powdered spices. Cook until oil separates.",
+            "Add boiled rajma with some water. Simmer for 15–20 minutes to thicken.",
+            "Sprinkle garam masala and mix well.",
+            "Serve hot with rice or roti."
+          ],
+        "image": "https://images.unsplash.com/photo-1661956600651-89801d3b9d5a"
+        },
+        "paneer_tikka_masala": {
+          "name": "Paneer Tikka Masala",
+        "category": "Bhaji",
+          "time": "45 mins",
+        "difficulty": "Medium",
+        "description": "Grilled paneer cubes simmered in a spicy and creamy tomato-based masala.",
+          "ingredients": [
+            "200g paneer cubes",
+            "1 onion, finely chopped",
+            "2 tomatoes, pureed",
+            "1 tbsp ginger-garlic paste",
+            "1/2 cup curd",
+            "1 tsp cumin seeds",
+            "1 tsp red chilli powder",
+            "1 tsp garam masala",
+            "1 tsp kasuri methi",
+            "Salt to taste",
+            "Oil",
+            "Fresh cream for garnish"
+          ],
+          "instructions": [
+            "Marinate paneer cubes in curd, red chilli powder, garam masala and salt for 30 minutes.",
+            "Grill or shallow fry the paneer cubes until golden.",
+            "Heat oil in a pan. Add cumin seeds and let them splutter.",
+            "Add onions and sauté until golden. Stir in ginger-garlic paste and cook for 1 minute.",
+            "Add tomato puree, red chilli powder and cook until oil separates.",
+            "Add kasuri methi and a splash of water. Mix well.",
+            "Add grilled paneer cubes and simmer for 5–7 minutes.",
+            "Garnish with fresh cream and serve hot."
+          ],
+        "image": "https://images.unsplash.com/photo-1617196035154-5cf0563a43b3"
+        },
+        "methi_matar_malai": {
+          "name": "Methi Matar Malai",
+        "category": "Bhaji",
+          "time": "30 mins",
+        "difficulty": "Easy",
+        "description": "A mildly spiced, creamy curry of fenugreek leaves and peas with a cashew-cream base.",
+          "ingredients": [
+            "1 cup fresh methi leaves (fenugreek), chopped",
+            "1/2 cup green peas",
+            "1 onion, finely chopped",
+            "1/2 cup fresh cream",
+            "1 tbsp cashew paste",
+            "1 tsp ginger paste",
+            "1/2 tsp cumin seeds",
+            "1/2 tsp garam masala",
+            "Salt to taste",
+            "Ghee or oil"
+          ],
+          "instructions": [
+            "Heat ghee in a pan. Add cumin seeds and let them splutter.",
+            "Add onions and sauté until translucent.",
+            "Stir in ginger paste and cook for 1 minute.",
+            "Add chopped methi leaves and sauté until the bitterness reduces.",
+            "Add boiled green peas and cashew paste. Mix well.",
+            "Pour in cream and sprinkle garam masala. Cook on low flame for 5–7 minutes.",
+            "Serve hot with naan or paratha."
+          ],
+        "image": "https://images.unsplash.com/photo-1622473590773-41d39c1c9a0a"
+        },
+        "daal": {
+          "name": "Daal",
+        "category": "Bhaji",
+          "time": "25 mins",
+        "difficulty": "Easy",
+        "description": "A simple tempered toor dal flavoured with garlic and curry leaves — everyday comfort food.",
+          "ingredients": [
+            "1 cup toor dal (arhar dal)",
+            "1 tomato, chopped",
+            "1/2 tsp turmeric powder",
+            "1 tsp mustard seeds",
+            "1 tsp cumin seeds",
+            "2 dry red chillies",
+            "2 cloves garlic, sliced",
+            "Curry leaves",
+            "Salt to taste",
+            "Ghee"
+          ],
+          "instructions": [
+            "Pressure cook dal with turmeric, salt and chopped tomato until soft.",
+            "Mash the cooked dal and adjust consistency with water.",
+            "Heat ghee in a pan. Add mustard seeds, cumin seeds, garlic, curry leaves and red chillies. Sauté until fragrant.",
+            "Pour this tempering over the dal and mix well.",
+            "Simmer for 2–3 minutes and serve hot with rice."
+          ],
+        "image": "https://images.unsplash.com/photo-1644363563218-b9d8b87222e0"
+        },
+        "palak_paneer": {
+          "name": "Palak Paneer",
+        "category": "Bhaji",
+          "time": "35 mins",
+        "difficulty": "Medium",
+        "description": "Creamy spinach curry with cubes of cottage cheese — nutritious and flavourful.",
+          "ingredients": [
+            "200g paneer cubes",
+            "2 cups spinach leaves (blanched and pureed)",
+            "1 onion, finely chopped",
+            "1 tomato, pureed",
+            "1 tsp ginger-garlic paste",
+            "1/2 tsp cumin seeds",
+            "1/2 tsp garam masala",
+            "Salt to taste",
+            "Cream for garnish",
+            "Oil"
+          ],
+          "instructions": [
+            "Heat oil in a pan. Add cumin seeds and let them splutter.",
+            "Add onions and sauté until golden. Stir in ginger-garlic paste and cook for 1 minute.",
+            "Add tomato puree and cook until oil separates.",
+            "Add spinach puree, salt, garam masala and a splash of water. Simmer for 5 minutes.",
+            "Add paneer cubes and cook for another 5 minutes.",
+            "Garnish with cream and serve hot."
+          ],
+        "image": "https://images.unsplash.com/photo-1617196035154-5cf0563a43b3"
+        },
+        "sambhar": {
+          "name": "Sambhar",
+        "category": "Bhaji",
+          "time": "40 mins",
+        "difficulty": "Medium",
+        "description": "South-Indian lentil and vegetable stew spiced with sambar powder and tangy tamarind.",
+          "ingredients": [
+            "1 cup toor dal",
+            "1/2 cup chopped mixed vegetables (carrot, drumstick, beans)",
+            "1 tomato, chopped",
+            "1 tbsp tamarind pulp",
+            "2 tbsp sambar powder",
+            "1 tsp mustard seeds",
+            "Curry leaves",
+            "2 dry red chillies",
+            "Salt to taste",
+            "Oil"
+          ],
+          "instructions": [
+            "Pressure cook toor dal with turmeric and salt until soft. Mash and set aside.",
+            "Boil vegetables and tomato until soft. Add tamarind pulp and sambar powder and simmer for 10 minutes.",
+            "Add mashed dal to the vegetables and mix well. Adjust consistency with water and simmer for 5 minutes.",
+            "Heat oil in a small pan. Add mustard seeds, curry leaves and red chillies for tempering.",
+            "Pour tempering over sambhar, mix well and serve hot with rice or idli."
+          ],
+        "image": "https://images.unsplash.com/photo-1623051533256-b5793a225d5b"
+        },
+        "bhindi": {
+          "name": "Bhindi",
+        "category": "Bhaji",
+          "time": "25 mins",
+        "difficulty": "Easy",
+        "description": "Crispy, non-sticky ladyfinger sabzi spiced simply to go with rotis.",
+          "ingredients": [
+            "250g bhindi (ladyfinger), chopped",
+            "1 onion, sliced",
+            "1 tomato, chopped",
+            "1 tsp cumin seeds",
+            "1/2 tsp turmeric powder",
+            "1 tsp coriander powder",
+            "1 tsp red chilli powder",
+            "Salt to taste",
+            "Oil"
+          ],
+          "instructions": [
+            "Heat oil in a pan. Add cumin seeds and let them splutter.",
+            "Add onions and sauté until translucent.",
+            "Add bhindi and cook uncovered, stirring occasionally, until non-sticky.",
+            "Add tomatoes and spices. Cook until bhindi is tender and well coated.",
+            "Serve hot with chapati."
+          ],
+        "image": "https://images.unsplash.com/photo-1661956600651-89801d3b9d5a"
+        },
+        "kadi": {
+          "name": "Kadi",
+        "category": "Bhaji",
+          "time": "35 mins",
+        "difficulty": "Easy",
+        "description": "A tangy curd-besan gravy tempered with spices — a comfort dish with rice.",
+          "ingredients": [
+            "1 cup curd",
+            "2 tbsp besan (gram flour)",
+            "2 cups water",
+            "1/2 tsp turmeric powder",
+            "1 tsp mustard seeds",
+            "1 tsp cumin seeds",
+            "Curry leaves",
+            "2 dry red chillies",
+            "Salt to taste",
+            "Oil"
+          ],
+          "instructions": [
+            "Whisk curd, besan, turmeric, salt and water together to form a smooth mixture.",
+            "Heat oil in a pan. Add mustard seeds, cumin seeds, curry leaves and red chillies.",
+            "Pour in the curd mixture and stir continuously until it starts boiling.",
+            "Simmer on low flame for 15–20 minutes, stirring occasionally.",
+            "Serve hot with steamed rice."
+          ],
+        "image": "https://images.unsplash.com/photo-1622473590773-41d39c1c9a0a"
+        }
+  },
+  "Chawal": {
+        "veg_biryani": {
+          "name": "Veg Biryani",
+        "category": "Chawal",
+          "time": "50 mins",
+        "difficulty": "Medium",
+        "description": "Layered aromatic basmati rice with mixed vegetables and biryani spices.",
+          "ingredients": [
+            "1 cup basmati rice",
+            "2 cups mixed vegetables (carrot, beans, peas, cauliflower)",
+            "1 onion, sliced",
+            "2 tomatoes, chopped",
+            "1 tbsp ginger-garlic paste",
+            "1/2 tsp turmeric powder",
+            "1 tsp red chilli powder",
+            "2 tsp biryani masala",
+            "4 cups water",
+            "Salt to taste",
+            "Oil",
+            "Fresh coriander and mint leaves"
+          ],
+          "instructions": [
+            "Wash and soak basmati rice for 30 minutes.",
+            "Heat oil in a pan, sauté onions until golden brown.",
+            "Add ginger-garlic paste and cook for 1 minute.",
+            "Add tomatoes, turmeric, red chilli powder and biryani masala. Cook until tomatoes soften.",
+            "Add mixed vegetables and sauté for 5 minutes.",
+            "Add rice and 4 cups water, salt. Bring to a boil, then simmer covered for 15 minutes until rice is cooked.",
+            "Garnish with coriander and mint leaves. Serve hot with raita."
+          ],
+        "image": "https://images.unsplash.com/photo-1617196035154-5cf0563a43b3"
+        },
+        "khichdi": {
+          "name": "Khichdi",
+        "category": "Chawal",
+          "time": "30 mins",
+        "difficulty": "Easy",
+        "description": "Comforting one-pot meal of rice and moong dal — light and nourishing.",
+          "ingredients": [
+            "1/2 cup rice",
+            "1/2 cup moong dal (split yellow lentils)",
+            "1/2 cup mixed vegetables (carrot, beans, peas)",
+            "1/2 tsp turmeric powder",
+            "1 tsp cumin seeds",
+            "2 cups water",
+            "Salt to taste",
+            "Ghee or oil"
+          ],
+          "instructions": [
+            "Wash rice and dal together. Soak for 15 minutes.",
+            "Heat ghee or oil in a pressure cooker. Add cumin seeds and sauté for a few seconds.",
+            "Add vegetables and turmeric, sauté for 2–3 minutes.",
+            "Add soaked rice and dal, water and salt. Mix well.",
+            "Pressure cook for 2 whistles on medium flame.",
+            "Open once pressure is released. Serve hot with pickle or yogurt."
+          ],
+        "image": "https://images.unsplash.com/photo-1590080871720-8b5a093f0b34"
+        },
+        "lemon_rice": {
+          "name": "Lemon Rice",
+        "category": "Chawal",
+          "time": "15 mins",
+        "difficulty": "Easy",
+        "description": "Zesty rice tempered with mustard seeds and curry leaves — quick and bright.",
+          "ingredients": [
+            "1 cup cooked rice",
+            "1 tbsp lemon juice",
+            "1/2 tsp turmeric powder",
+            "1 tsp mustard seeds",
+            "2 dry red chillies",
+            "Curry leaves",
+            "Salt to taste",
+            "2 tsp oil"
+          ],
+          "instructions": [
+            "Heat oil in a pan. Add mustard seeds, dry red chillies and curry leaves.",
+            "Add turmeric powder and sauté for a few seconds.",
+            "Add cooked rice, salt and mix well.",
+            "Turn off heat, add lemon juice and mix thoroughly.",
+            "Serve hot as a simple and flavorful rice dish."
+          ],
+        "image": "https://images.unsplash.com/photo-1593809285201-4dc7c82dbd53"
+        },
+        "pulav": {
+          "name": "Pulav",
+        "category": "Chawal",
+          "time": "30 mins",
+        "difficulty": "Easy",
+        "description": "Quick vegetable pulao flavored with whole spices — great for weeknights.",
+          "ingredients": [
+            "1 cup basmati rice",
+            "1 cup mixed vegetables (carrot, peas, beans)",
+            "1 onion, sliced",
+            "2 cloves garlic, chopped",
+            "1 bay leaf",
+            "2 cups water",
+            "1/2 tsp garam masala",
+            "Salt to taste",
+            "Oil or ghee"
+          ],
+          "instructions": [
+            "Wash and soak rice for 20 minutes.",
+            "Heat ghee or oil in a pan. Add bay leaf, garlic and sauté for 1 minute.",
+            "Add onions and cook until translucent.",
+            "Add vegetables and sauté for 3–4 minutes.",
+            "Add rice, garam masala, salt and water. Bring to boil.",
+            "Cover and simmer on low heat until rice is cooked and water is absorbed.",
+            "Fluff rice gently and serve hot."
+          ],
+        "image": "https://images.unsplash.com/photo-1601050690597-1f5f3edb3a1c"
+        }
+  },
+  "Roti": {
+        "naan": {
+          "name": "Naan",
+        "category": "Roti",
+          "time": "2 hrs (incl rise)",
+        "difficulty": "Medium",
+        "description": "Soft, pillowy flatbreads made with maida; perfect for scooping curries.",
+          "ingredients": [
+            "2 cups all-purpose flour (maida)",
+            "1 tsp sugar",
+            "1/2 tsp salt",
+            "1 tsp yeast",
+            "1/2 cup warm milk",
+            "2 tbsp yogurt",
+            "2 tbsp oil",
+            "Butter for brushing"
+          ],
+          "instructions": [
+            "Dissolve sugar in warm milk and add yeast. Let it activate for 10 minutes.",
+            "Mix flour, salt, yogurt, and oil in a bowl. Add the yeast mixture and knead into a soft dough.",
+            "Cover and let it rise for 1–2 hours until doubled in size.",
+            "Divide dough into balls. Roll each ball into an oval shape.",
+            "Cook on a hot tawa or skillet until bubbles form. Flip and cook the other side.",
+            "Optional: Cook over open flame for a few seconds to get charred spots.",
+            "Brush with butter and serve hot."
+          ],
+        "image": "https://images.unsplash.com/photo-1594007653821-8c45e15608a4"
+        },
+        "aloo_parantha": {
+          "name": "Aloo Parantha",
+        "category": "Roti",
+          "time": "45 mins",
+        "difficulty": "Medium",
+        "description": "Stuffed whole-wheat flatbread with spiced mashed potato — a filling breakfast favorite.",
+          "ingredients": [
+            "2 cups wheat flour",
+            "4 boiled potatoes, mashed",
+            "1 tsp cumin seeds",
+            "1 tsp red chilli powder",
+            "1 tsp garam masala",
+            "Salt to taste",
+            "Oil or ghee for cooking"
+          ],
+          "instructions": [
+            "Mix mashed potatoes with spices and salt.",
+            "Prepare a soft wheat flour dough and let it rest for 20 minutes.",
+            "Roll out a small ball of dough, place potato filling in the center and fold edges to seal.",
+            "Roll out gently into a flat round shape.",
+            "Cook on a hot tawa, brushing oil or ghee, until golden brown on both sides.",
+            "Serve hot with curd or pickle."
+          ],
+        "image": "https://images.unsplash.com/photo-1608130835125-4ed6b04aee8d"
+        },
+        "kulcha": {
+          "name": "Kulcha",
+        "category": "Roti",
+          "time": "1 hr",
+        "difficulty": "Medium",
+        "description": "Soft, slightly leavened flatbread often served with chole or curries.",
+          "ingredients": [
+            "2 cups all-purpose flour (maida)",
+            "1 tsp sugar",
+            "1/2 tsp salt",
+            "1/2 tsp baking powder",
+            "1/4 cup yogurt",
+            "2 tbsp oil",
+            "Water for kneading",
+            "Butter for brushing"
+          ],
+          "instructions": [
+            "Mix flour, sugar, salt, and baking powder in a bowl.",
+            "Add yogurt and oil. Knead into a soft dough with water as needed.",
+            "Cover and let the dough rest for 1 hour.",
+            "Divide dough into balls and roll out each into oval shapes.",
+            "Cook on a hot tawa until golden brown spots appear. Optionally, bake in oven or on open flame for puffing.",
+            "Brush with butter and serve hot."
+          ],
+        "image": "https://images.unsplash.com/photo-1633603666828-97b1cd2d564f"
+        },
+        "rumali_roti": {
+          "name": "Rumali Roti",
+        "category": "Roti",
+          "time": "45 mins",
+        "difficulty": "Medium",
+        "description": "Very thin, handkerchief-style roti folded into layers — great with kebabs and curries.",
+          "ingredients": [
+            "2 cups all-purpose flour",
+            "1/2 tsp salt",
+            "Water for kneading",
+            "Oil for rolling"
+          ],
+          "instructions": [
+            "Mix flour and salt, knead into a smooth, soft dough with water.",
+            "Rest the dough for 30 minutes, covered with a damp cloth.",
+            "Divide into small balls. Roll each ball as thin as possible.",
+            "Heat a large skillet or tawa. Flip the roti and cook on both sides quickly.",
+            "Fold like a handkerchief (rumal) and serve hot.",
+            "Serve with curries or kebabs."
+          ],
+        "image": "https://images.unsplash.com/photo-1604917862152-39e3f4aa1bda"
+        },
+        "thepla": {
+          "name": "Thepla",
+        "category": "Roti",
+          "time": "30 mins",
+        "difficulty": "Easy",
+        "description": "Spiced Gujarati flatbread made with fenugreek leaves — perfect for travel.",
+          "ingredients": [
+            "2 cups whole wheat flour",
+            "1 cup fenugreek leaves (methi), finely chopped",
+            "1 tsp turmeric powder",
+            "1 tsp red chilli powder",
+            "1 tsp cumin seeds",
+            "Salt to taste",
+            "Water for kneading",
+            "Oil for cooking"
+          ],
+          "instructions": [
+            "Mix all ingredients in a bowl to form a soft dough.",
+            "Divide dough into balls and roll out into thin circles.",
+            "Cook on a hot tawa, applying a little oil on both sides until golden brown spots appear.",
+            "Serve hot with yogurt or pickle."
+          ],
+        "image": "https://images.unsplash.com/photo-1634212315435-7f83b1c8b3cf"
+        }
+  },
+  "Mithai": {
+        "jalebi": {
+          "name": "Jalebi",
+          "category": "Mithai",
+          "time": "2 hrs (including resting)",
+        "difficulty": "Medium",
+        "description": "Crispy sweet spirals soaked in saffron-scented sugar syrup — classic festival treat.",
+          "ingredients": [
+            "1 cup all-purpose flour (maida)",
+            "2 tbsp gram flour (besan)",
+            "1/2 cup yogurt",
+            "1/4 tsp baking powder",
+            "1/2 cup water",
+            "Sugar syrup: 1 cup sugar, 1/2 cup water, 1/4 tsp cardamom powder",
+            "Oil for frying"
+          ],
+          "instructions": [
+            "Mix maida, besan, yogurt, baking powder and water to make a smooth batter. Rest for 2 hours.",
+            "Prepare sugar syrup by boiling sugar, water, and cardamom powder until slightly sticky. Keep warm.",
+            "Heat oil in a wide pan. Pour batter in a squeeze bottle or cloth to form spiral shapes into hot oil.",
+            "Fry until golden and crisp, then immediately dip in warm sugar syrup for 30 seconds.",
+            "Remove and place on a plate. Repeat with remaining batter.",
+            "Serve warm as a sweet dessert."
+          ],
+        "image": "https://images.unsplash.com/photo-1601050690597-1f5f3edb3a1c"
+        },
+        "gulab_jamun": {
+          "name": "Gulab Jamun",
+          "category": "Mithai",
+          "time": "1.5 hrs",
+        "difficulty": "Medium",
+        "description": "Soft fried milk-balls soaked in fragrant sugar syrup — a rich dessert loved across India.",
+          "ingredients": [
+            "1 cup milk powder",
+            "1/4 cup all-purpose flour",
+            "1/4 cup milk",
+            "2 tbsp ghee",
+            "Sugar syrup: 1 cup sugar, 1/2 cup water, 2 cardamom pods",
+            "Oil for frying"
+          ],
+          "instructions": [
+            "Mix milk powder, flour, ghee, and milk to form a smooth dough. Rest for 10 minutes.",
+            "Divide dough into small balls, ensuring no cracks.",
+            "Heat oil and fry balls on low-medium flame until golden brown.",
+            "Prepare sugar syrup by boiling sugar, water, and cardamom pods. Keep warm.",
+          "Immerse fried balls in warm sugar syrup for 1–2 hours.",
+            "Serve soft and syrupy gulab jamuns warm or at room temperature."
+          ],
+        "image": "https://images.unsplash.com/photo-1601050690597-1f5f3edb3a1c"
+        },
+        "kaju_katli": {
+          "name": "Kaju Katli",
+          "category": "Mithai",
+          "time": "30 mins",
+        "difficulty": "Easy",
+        "description": "Silky diamond-shaped cashew fudge — simple, elegant sweet often gifted during festivals.",
+          "ingredients": [
+            "1 cup cashew nuts",
+            "1/2 cup sugar",
+            "1/4 cup water",
+            "1/2 tsp ghee for greasing"
+          ],
+          "instructions": [
+            "Grind cashew nuts to a fine powder.",
+            "Boil sugar and water to make a one-string consistency syrup.",
+            "Add cashew powder to the syrup and mix quickly on low heat until it thickens.",
+            "Cool slightly and knead into a smooth dough.",
+            "Roll out on greased parchment paper to 1/4 inch thickness.",
+            "Cut into diamond-shaped pieces and serve."
+          ],
+        "image": "https://images.unsplash.com/photo-1601050690597-1f5f3edb3a1c"
+        }
+  },
+  "Others": {
+        "hummus": {
+          "name": "Hummus",
+        "category": "Others",
+          "time": "10 mins",
+        "difficulty": "Easy",
+        "description": "Creamy Middle-Eastern dip of blended chickpeas, tahini and lemon — great as a spread or dip.",
+          "ingredients": [
+            "1 cup cooked chickpeas",
+            "2 tbsp tahini",
+            "2 tbsp olive oil",
+            "1-2 garlic cloves",
+            "1 lemon, juiced",
+            "Salt to taste",
+            "Water as needed"
+          ],
+          "instructions": [
+            "In a blender, combine cooked chickpeas, tahini, garlic, lemon juice, olive oil, and salt.",
+            "Blend until smooth. Add water little by little to adjust consistency.",
+            "Taste and adjust salt or lemon juice as needed.",
+            "Transfer to a serving bowl and drizzle olive oil on top.",
+            "Serve with pita bread or fresh vegetables."
+          ],
+        "image": "https://images.unsplash.com/photo-1629890094437-3c74a9c4dc1e"
+        },
+        "falafel": {
+          "name": "Falafel",
+        "category": "Others",
+          "time": "40 mins",
+        "difficulty": "Medium",
+        "description": "Crispy deep-fried balls made from ground soaked chickpeas and herbs — great in wraps or salads.",
+          "ingredients": [
+            "1 cup soaked chickpeas",
+            "1 small onion, chopped",
+            "2 garlic cloves",
+            "1 tsp cumin powder",
+            "1/2 tsp coriander powder",
+            "Salt to taste",
+            "Oil for deep frying",
+            "Fresh parsley or cilantro"
+          ],
+          "instructions": [
+            "Grind soaked chickpeas with onion, garlic, cumin, coriander, parsley and salt to a coarse paste.",
+            "Shape mixture into small balls or patties.",
+            "Heat oil in a deep pan. Fry falafel balls until golden brown and crisp.",
+            "Drain on paper towels and serve hot with tahini sauce or salad."
+          ],
+        "image": "https://images.unsplash.com/photo-1629890094437-3c74a9c4dc1e"
+        },
+        "lifafa": {
+          "name": "Lifafa",
+        "category": "Others",
+          "time": "30 mins",
+        "difficulty": "Easy",
+        "description": "Crispy parcel made with spring roll pastry filled with mixed veggies — great snack or starter.",
+          "ingredients": [
+            "1 sheet spring roll pastry or phyllo dough",
+            "1/2 cup mixed vegetables (carrot, beans, cabbage), finely chopped",
+            "1 tsp soy sauce",
+            "1 tsp cornstarch",
+            "Salt and pepper to taste",
+            "Oil for baking/frying"
+          ],
+          "instructions": [
+            "Cook mixed vegetables in a pan with a little oil. Add soy sauce, salt, pepper and cornstarch. Cook until thickened.",
+            "Place a spoonful of filling on pastry sheet and fold into a triangle/rectangle.",
+            "Seal edges with water.",
+          "Bake in oven at 180°C for 15–20 minutes until golden, or deep fry until crisp.",
+            "Serve hot with chutney or sauce."
+          ],
+        "image": "https://images.unsplash.com/photo-1629890094437-3c74a9c4dc1e"
+        }
+  }
+  }
+}
